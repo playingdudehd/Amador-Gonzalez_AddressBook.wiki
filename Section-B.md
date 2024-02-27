@@ -1,0 +1,1 @@
+[javadoc document](https://playingdudehd.github.io/javadocreport/)
